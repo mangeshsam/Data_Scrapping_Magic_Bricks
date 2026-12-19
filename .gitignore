@@ -1,0 +1,12 @@
+# Local Python environments
+Data_Scrapping_env/
+scrapping_Data_env/
+.venv/
+venv/
+
+# Local configuration and generated files
+.env
+__pycache__/
+*.py[cod]
+screenshot.png
+chromedriver.exe
